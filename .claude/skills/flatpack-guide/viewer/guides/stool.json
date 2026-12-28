@@ -1,0 +1,451 @@
+{
+  "title": "Example stool",
+  "about": "A made-up stool, not a real product.",
+  "axes": "Centimetres. x: up from the floor. y: from the first side to the second. z: back to front, 0 down the middle.",
+  "fittings": [
+    {
+      "id": "D30",
+      "name": "Dowel",
+      "shape": "dowel",
+      "length": 3,
+      "inBox": 4,
+      "colour": "#15803d"
+    },
+    {
+      "id": "S50",
+      "name": "Screw",
+      "shape": "woodScrew",
+      "inBox": 6,
+      "colour": "#c2410c"
+    }
+  ],
+  "stands": {
+    "onEnd": {
+      "turns": [],
+      "means": "lying on the first side"
+    },
+    "upright": {
+      "turns": [
+        ["z", 90]
+      ],
+      "means": "the right way up"
+    }
+  },
+  "parts": [
+    {
+      "id": "firstSide",
+      "name": "first side",
+      "pieces": [
+        {
+          "name": "side",
+          "outline": [
+            [0, 13],
+            [41, 13],
+            [41, -13],
+            [0, -13],
+            [0, -8],
+            [1.56, -7.92],
+            [3.06, -7.7],
+            [4.44, -7.33],
+            [5.66, -6.84],
+            [6.65, -6.24],
+            [7.39, -5.56],
+            [7.85, -4.81],
+            [8, -4.04],
+            [8, 4.04],
+            [7.85, 4.81],
+            [7.39, 5.56],
+            [6.65, 6.24],
+            [5.66, 6.84],
+            [4.44, 7.33],
+            [3.06, 7.7],
+            [1.56, 7.92],
+            [0, 8]
+          ],
+          "span": [0, 1.8],
+          "smooth": true
+        }
+      ],
+      "holes": [
+        {
+          "for": "screw into the rail",
+          "facing": "y",
+          "at": [
+            [28, 0]
+          ],
+          "faces": [1.8, 0],
+          "radius": 0.4
+        },
+        {
+          "for": "dowels, inside face",
+          "facing": "y",
+          "at": [
+            [25.6, 0],
+            [30.4, 0]
+          ],
+          "faces": [1.8],
+          "radius": 0.4
+        },
+        {
+          "for": "seat screws, top edge",
+          "facing": "x",
+          "at": [
+            [0.9, 8],
+            [0.9, -8]
+          ],
+          "faces": [41],
+          "radius": 0.25
+        }
+      ]
+    },
+    {
+      "id": "secondSide",
+      "name": "second side",
+      "pieces": [
+        {
+          "name": "side",
+          "outline": [
+            [0, 13],
+            [41, 13],
+            [41, -13],
+            [0, -13],
+            [0, -8],
+            [1.56, -7.92],
+            [3.06, -7.7],
+            [4.44, -7.33],
+            [5.66, -6.84],
+            [6.65, -6.24],
+            [7.39, -5.56],
+            [7.85, -4.81],
+            [8, -4.04],
+            [8, 4.04],
+            [7.85, 4.81],
+            [7.39, 5.56],
+            [6.65, 6.24],
+            [5.66, 6.84],
+            [4.44, 7.33],
+            [3.06, 7.7],
+            [1.56, 7.92],
+            [0, 8]
+          ],
+          "span": [34.2, 36],
+          "smooth": true
+        }
+      ],
+      "holes": [
+        {
+          "for": "screw into the rail",
+          "facing": "y",
+          "at": [
+            [28, 0]
+          ],
+          "faces": [34.2, 36],
+          "radius": 0.4
+        },
+        {
+          "for": "dowels, inside face",
+          "facing": "y",
+          "at": [
+            [25.6, 0],
+            [30.4, 0]
+          ],
+          "faces": [34.2],
+          "radius": 0.4
+        },
+        {
+          "for": "seat screws, top edge",
+          "facing": "x",
+          "at": [
+            [35.1, 8],
+            [35.1, -8]
+          ],
+          "faces": [41],
+          "radius": 0.25
+        }
+      ]
+    },
+    {
+      "id": "rail",
+      "name": "rail",
+      "pieces": [
+        {
+          "name": "rail",
+          "from": [24, 1.8, -0.9],
+          "to": [32, 34.2, 0.9]
+        }
+      ],
+      "holes": [
+        {
+          "for": "dowels, ends",
+          "facing": "y",
+          "at": [
+            [25.6, 0],
+            [30.4, 0]
+          ],
+          "faces": [1.8, 34.2],
+          "radius": 0.4
+        },
+        {
+          "for": "screws, ends",
+          "facing": "y",
+          "at": [
+            [28, 0]
+          ],
+          "faces": [1.8, 34.2],
+          "radius": 0.25
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "seat",
+      "pieces": [
+        {
+          "name": "seat",
+          "from": [41, -2, -15],
+          "to": [43, 38, 15]
+        }
+      ],
+      "holes": [
+        {
+          "for": "screws, right through",
+          "facing": "x",
+          "at": [
+            [0.9, 8],
+            [0.9, -8],
+            [35.1, 8],
+            [35.1, -8]
+          ],
+          "faces": [41, 43],
+          "radius": 0.4
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "number": 1,
+      "title": "Put four dowels in the rail",
+      "seconds": 5,
+      "stand": "upright",
+      "show": ["rail"],
+      "view": {
+        "yaw": 40,
+        "pitch": 28
+      },
+      "close": [28, 34.2, 0],
+      "closeSize": 22,
+      "actions": [
+        {
+          "from": 0,
+          "text": "Take the rail."
+        },
+        {
+          "from": 0.2,
+          "text": "Push two dowels into each end, about half way in."
+        }
+      ],
+      "check": "Leave the small hole in the middle of each end empty. It is for a screw.",
+      "fit": [
+        {
+          "fitting": "D30",
+          "on": "rail",
+          "into": [0, 1, 0],
+          "spots": [
+            [25.6, 1.8, 0],
+            [30.4, 1.8, 0]
+          ],
+          "start": 0.25,
+          "end": 0.9,
+          "distance": 10
+        },
+        {
+          "fitting": "D30",
+          "on": "rail",
+          "into": [0, -1, 0],
+          "spots": [
+            [25.6, 34.2, 0],
+            [30.4, 34.2, 0]
+          ],
+          "start": 0.25,
+          "end": 0.9,
+          "distance": 10
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Stand the rail on one side",
+      "seconds": 6,
+      "stand": "onEnd",
+      "show": ["firstSide", "rail"],
+      "watch": [1],
+      "view": {
+        "yaw": 37,
+        "pitch": 24
+      },
+      "close": [28, 1.8, 0],
+      "closeSize": 24,
+      "actions": [
+        {
+          "from": 0,
+          "text": "Lay one side flat, with its small holes facing up."
+        },
+        {
+          "from": 0.2,
+          "text": "Lower the rail until both dowels are right in."
+        }
+      ],
+      "check": "The rail sits nearer the top of the side than the feet.",
+      "moves": [
+        {
+          "part": "rail",
+          "path": [
+            { "t": 0.2, "shift": [0, 20, 0] },
+            { "t": 0.95, "shift": [0, 0, 0] }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Put the other side on top",
+      "seconds": 6,
+      "stand": "onEnd",
+      "show": ["firstSide", "rail", "secondSide"],
+      "watch": [1],
+      "view": {
+        "yaw": 37,
+        "pitch": 21
+      },
+      "close": [28, 34.2, 0],
+      "closeSize": 24,
+      "actions": [
+        {
+          "from": 0,
+          "text": "Hold the other side above, with its feet pointing the same way."
+        },
+        {
+          "from": 0.2,
+          "text": "Lower it on to the dowels."
+        }
+      ],
+      "check": "Both sets of feet point the same way.",
+      "moves": [
+        {
+          "part": "secondSide",
+          "path": [
+            { "t": 0.2, "shift": [0, 20, 0] },
+            { "t": 0.95, "shift": [0, 0, 0] }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Stand it up and screw the sides on",
+      "seconds": 10,
+      "stand": "upright",
+      "tip": {
+        "about": "z",
+        "degrees": 90,
+        "start": 0.03,
+        "end": 0.4
+      },
+      "show": ["firstSide", "rail", "secondSide"],
+      "view": {
+        "yaw": 41,
+        "pitch": 19
+      },
+      "close": [28, 36, 0],
+      "closeSize": 22,
+      "actions": [
+        {
+          "from": 0,
+          "text": "Turn it on to its feet."
+        },
+        {
+          "from": 0.42,
+          "text": "Put a screw through each side, into the end of the rail, and tighten it."
+        }
+      ],
+      "check": "There are no gaps between the rail and the sides.",
+      "fit": [
+        {
+          "fitting": "S50",
+          "on": "firstSide",
+          "into": [0, 1, 0],
+          "spots": [
+            [28, 0, 0]
+          ],
+          "start": 0.48,
+          "end": 0.95,
+          "distance": 12,
+          "spins": 7
+        },
+        {
+          "fitting": "S50",
+          "on": "secondSide",
+          "into": [0, -1, 0],
+          "spots": [
+            [28, 36, 0]
+          ],
+          "start": 0.48,
+          "end": 0.95,
+          "distance": 12,
+          "spins": 7
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Fit the seat",
+      "seconds": 10,
+      "stand": "upright",
+      "show": ["firstSide", "rail", "secondSide", "seat"],
+      "view": {
+        "yaw": 41,
+        "pitch": 19
+      },
+      "close": [43, 35.1, 4],
+      "closeSize": 28,
+      "actions": [
+        {
+          "from": 0,
+          "text": "Lower the seat on to the sides."
+        },
+        {
+          "from": 0.45,
+          "text": "Put a screw into each of the four holes and tighten it."
+        }
+      ],
+      "check": "The seat sticks out by the same amount on every side.",
+      "moves": [
+        {
+          "part": "seat",
+          "path": [
+            { "t": 0.05, "shift": [12, 0, 0] },
+            { "t": 0.4, "shift": [0, 0, 0] }
+          ]
+        }
+      ],
+      "fit": [
+        {
+          "fitting": "S50",
+          "on": "seat",
+          "into": [-1, 0, 0],
+          "spots": [
+            [43, 0.9, 8],
+            [43, 0.9, -8],
+            [43, 35.1, 8],
+            [43, 35.1, -8]
+          ],
+          "start": 0.5,
+          "end": 0.95,
+          "distance": 12,
+          "spins": 7
+        }
+      ]
+    }
+  ]
+}

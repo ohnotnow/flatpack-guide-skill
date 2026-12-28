@@ -1,0 +1,14 @@
+{
+  "page": "made up, in place of the file product.py saves",
+  "name": "Example stool",
+  "measurements": {
+    "Height": "43 cm",
+    "Width": "40 cm",
+    "Depth": "30 cm",
+    "Tested for": "100 kg"
+  },
+  "pictures": [],
+  "videos": [],
+  "boxes": [],
+  "manuals": []
+}

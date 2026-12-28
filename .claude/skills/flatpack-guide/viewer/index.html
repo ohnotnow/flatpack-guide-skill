@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step by step</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<main>
+  <section class="stage" aria-label="3D view">
+    <canvas id="view" tabindex="0" role="img" aria-label="3D drawing of the current step. Drag to turn it, or use the arrow keys."></canvas>
+    <div class="views" role="group" aria-label="Camera">
+      <button type="button" data-view="whole" aria-pressed="true">Whole thing</button>
+      <button type="button" data-view="close" aria-pressed="false">Close up</button>
+    </div>
+  </section>
+
+  <div class="player">
+    <button type="button" id="play">Play</button>
+    <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Position in this step">
+  </div>
+
+  <section class="guide">
+    <nav class="guides" id="guides" aria-label="Guides"></nav>
+    <nav class="steps" aria-label="Steps">
+      <button type="button" id="back">Back</button>
+      <select id="jump" aria-label="Go to step"></select>
+      <button type="button" id="next">Next</button>
+    </nav>
+    <h1 class="now"><span id="number"></span> <span id="title"></span></h1>
+    <ol id="actions"></ol>
+    <p class="check" id="check"></p>
+
+    <h2>Where does this one go?</h2>
+    <div class="tray" id="tray"></div>
+    <div class="answer" id="answer">
+      <p id="note" role="status"></p>
+      <div id="uses" role="group" aria-label="Steps that use it"></div>
+    </div>
+
+    <p class="small" id="source"></p>
+  </section>
+</main>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
