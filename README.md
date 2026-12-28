@@ -19,6 +19,8 @@ Give it a manual, or a link to an IKEA(TM) product page:
 
 > Can you make me a 3D guide from this manual? ~/Downloads/sideboard.pdf
 
+> Could you make a 3D guide from this page?  https://www.ikea.com/some/product-page-393234234
+
 A product page gives better results as it will have exact measurements for the dimensions on it.
 
 Your manuals and guides go in the gitignored `work/` folder. The skill itself is in `.claude/skills/flatpack-guide/`.
