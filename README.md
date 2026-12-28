@@ -4,24 +4,24 @@ Turns a flat-pack furniture manual into a 3D guide you can play, spin round and 
 
 ![An example stool with four numbered screws going into the seat](.claude/skills/flatpack-guide/example/stool.png)
 
-It is a skill for [Claude Code](https://claude.com/claude-code). Claude reads the pictures and works out what goes where. Scripts measure the drawings, so the 3D version matches the manual closely, and check the result: every fitting used, every hole filled, nothing passing through anything else.
+It is a skill for [Claude Code](https://claude.com/claude-code) or other agents. Claude reads the pictures and works out what goes where. Deterministic scripts measure the drawings, so the 3D version matches the manual closely, and check the result: every fitting used, every hole filled.
 
 ## Use it
 
-You need Claude Code, Node and Python 3. Clone this repository, then:
+You need Claude Code (codex, gemini - whatever), Node and Python 3. Clone this repository, then:
 
 ```bash
-cd flatpack-guide
+cd flatpack-guide-skill
 claude
 ```
 
-Give it a manual, or a link to an IKEA product page:
+Give it a manual, or a link to an IKEA(TM) product page:
 
 > Can you make me a 3D guide from this manual? ~/Downloads/sideboard.pdf
 
-A product page gives better results, because the measurements on it are used to check the ones from the drawings.
+A product page gives better results as it will have exact measurements for the dimensions on it.
 
-Your manuals and guides go in `work/`, which git ignores. The skill itself is in `.claude/skills/flatpack-guide/`, a hidden folder. It is only loaded when you run Claude in here. If you want it everywhere, copy that folder into `~/.claude/skills/`.
+Your manuals and guides go in the gitignored `work/` folder. The skill itself is in `.claude/skills/flatpack-guide/`.
 
 ## Try the example
 
@@ -33,13 +33,13 @@ Open http://localhost:8123 to build a small made-up stool. The guides load [thre
 
 ## What it is not good at
 
-- Manuals that are scans. It needs real lines to measure.
-- Carved or padded parts. Everything is made from flat boards.
-- Being right every time. If the guide and the paper disagree, trust the paper.
+- Manuals that are just scans rather than actual 'lines drawn in a pdf'.
+- Carved or padded parts.
+- Being perfect. If the guide and the paper disagree, trust the paper.
 
 Manuals belong to the companies that make the furniture, so think before publishing a guide made from one.
 
-This project has no connection with IKEA, which is a trademark of Inter IKEA Systems B.V.
+**Note**: This project has no connection with IKEA, which is a trademark of Inter IKEA Systems B.V.
 
 ## Licence
 
